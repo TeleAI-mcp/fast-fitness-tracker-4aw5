@@ -1,2 +1,3 @@
-# fast-fitness-tracker-4aw5
-Automated issue comment bot repository
+# Fast Fitness Tracker 4Aw5
+
+Automated issue comment bot repository.
